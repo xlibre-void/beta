@@ -127,6 +127,11 @@ pre_configure() {
 	esac
 }
 
+post_patch() {
+	vsed -i -e 's/INT32 \*dimension/int *dimension/' \
+		hw/xfree86/drivers/video/null/null.c
+}
+
 post_install() {
 	vinstall ${FILESDIR}/Xwrapper.config 644 etc/X11
 	vlicense COPYING
