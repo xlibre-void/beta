@@ -1,7 +1,7 @@
 # Template file for 'xf86-input-libinput'
 pkgname=xlibre-xf86-input-libinput
 _pkgname=xf86-input-libinput
-version=25.0.1
+version=25.0.2
 revision=3
 build_style=meson
 hostmakedepends="pkg-config git gawk"
@@ -14,7 +14,7 @@ provides="xf86-input-libinput-${version}_${revision}"
 replaces="xf86-input-libinput>=0"
 homepage="https://github.com/X11Libre/xf86-input-libinput"
 distfiles="https://github.com/X11Libre/${_pkgname}/archive/refs/tags/${pkgname}-${version}.tar.gz"
-checksum=d7d9246b6f9a03459a5b603b726aa4e4c0ec8ea669fff2f38976bc81eec96a44
+checksum=f7b1bd8d88c817b1d8a51edb12a6dedb901b1572bf4eae66043b634a124b2709
 
 post_install() {
 	vlicense COPYING
